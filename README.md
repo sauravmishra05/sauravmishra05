@@ -53,6 +53,25 @@
 - [Explore Sargam Web](https://github.com/sauravmishra05/sargam-web)
 - [Browse all repositories](https://github.com/sauravmishra05?tab=repositories)
 
+## 🛠️ What I'm Working On
+
+- 🎵 Improving the Sargam music experience across Android and web.
+- ✨ Refining app interfaces, usability, and performance.
+- 🔧 Learning through hands-on development and iterative fixes.
+
+## 🗺️ Project Roadmap
+
+- [ ] Continue improving Sargam Android and web experiences.
+- [ ] Polish UI consistency, navigation, and playback experience.
+- [ ] Add clear project documentation and screenshots.
+- [ ] Share more experiments and learnings through GitHub.
+
+## 🏆 GitHub Achievements
+
+<div align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=sauravmishra05&theme=algolia&no-frame=true&no-bg=true&margin-w=8&row=1" width="100%" alt="GitHub profile trophies" />
+</div>
+
 ## 📊 GitHub Dashboard
 
 <div align="center">
@@ -68,10 +87,21 @@
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=sauravmishra05&bg_color=0d1117&color=cbd5e1&line=67e8f9&point=a78bfa&area=true&hide_border=true&custom_title=My%20Contribution%20Activity" width="100%" alt="Contribution activity graph" />
 </div>
 
+## 🐍 Contribution Snake
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sauravmishra05/sauravmishra05/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sauravmishra05/sauravmishra05/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/sauravmishra05/sauravmishra05/output/github-contribution-grid-snake.svg" width="100%" />
+  </picture>
+</div>
+
 ---
 
 <div align="center">
 
+  <a href="https://github.com/sauravmishra05"><img src="https://img.shields.io/badge/GitHub-sauravmishra05-181717?style=for-the-badge&logo=github" alt="GitHub profile" /></a>
   <img src="https://komarev.com/ghpvc/?username=sauravmishra05&style=for-the-badge&color=0891b2&label=PROFILE+VIEWS" alt="Profile views" />
 
   **Thanks for visiting — have a great day!** ✨
